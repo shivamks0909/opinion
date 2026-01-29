@@ -1,0 +1,7 @@
+{
+  "name": "OpinionInsights - Enterprise Data Intelligence",
+  "description": "A high-end, production-ready Market Research and Data Intelligence platform featuring 3D visuals, sophisticated animations, and global insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
